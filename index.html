@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anamika Singh Raj — Developer</title>
+<meta name="description" content="Anamika’s portfolio of web apps, experiments with language and interactive code.">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+<script defer src="navigation.js"></script>
+</head>
+<body id="top">
+<header><a class="logo" href="#top">asr<i>.</i></a>
+<nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact ↘</a></nav>
+<div class="tools"><button id="quick" aria-label="Search portfolio" title="Search portfolio (Ctrl K)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><kbd>Ctrl K</kbd></button><button id="theme" aria-label="Toggle dark mode">◐</button></div></header>
+<dialog aria-label="Portfolio search"><div class="searchrow"><input autofocus type="search" aria-label="Search projects and pages" placeholder="Search projects and pages"><button id="close">Esc</button></div><div id="results"></div></dialog>
+<main>
+<section class="hero">
+<div><small><b></b> Frontend &amp; ML &nbsp; / &nbsp; B.Tech · CSBS</small>
+<h1>Anamika<br><i>Singh Raj</i></h1>
+<p>I build interfaces and explore data. My projects start with questions about conversations, housing prices and the places people visit in Bihar.</p>
+<a class="cta" href="#work">Explore my work &nbsp; ↓</a><a class="link github" href="https://github.com/Anamikaasinghraj">GitHub ↗</a></div>
+<figure><canvas width="1100" height="1100" aria-label="Rotating burgundy trefoil drawn with code"></canvas>
+<figcaption><small>Fig. 01 &nbsp; / &nbsp; Thread study</small><button id="rotate">Rotate ↻</button></figcaption></figure>
+</section>
+<section id="work"><small>01 / Projects</small><h2>Selected <i>work.</i></h2>
+<div class="filters"><button aria-pressed="true">All</button><button>AI app</button><button>ML</button><button>Analytics</button></div><article id="threadly"><div class="preview chat" aria-hidden="true"><div class="paper"><strong>Threadly<span> AI</span></strong><div class="bubble">Did we pick a day?</div><div class="bubble right">Friday works. Coffee at 4?</div><div class="bubble">See you there!</div><hr>✳ &nbsp; Friday · 4 PM · Coffee</div></div>
+<div><small>01 &nbsp; / &nbsp; Chat analysis</small><h3>Threadly AI</h3><p>I built Threadly to explore WhatsApp and Instagram chats. Readers can compare AI observations with message statistics and check them against the original conversation.</p>
+<details><summary>Next.js · React · OpenAI</summary><p>A chat has its own rhythm. Short replies like “sure” only make sense beside the message before them. That’s why I’m interested in how a conversation reads as a whole.</p></details>
+<a class="cta" href="https://threadly-ai-bay.vercel.app/">Live app ↗</a><a class="link" href="https://github.com/Anamikaasinghraj/Threadly-AI">Source ↗</a></div></article>
+<article id="housing"><div class="preview edit"><div class="paper"><small>Model notebook / 05</small><blockquote id="model">Linear Regression</blockquote><div id="note">A straight-line baseline for predicting price.</div><button id="next">Next model →</button></div></div>
+<div><small>02 / Machine learning</small><h3>Housing Price Prediction</h3><p>How much does a more complex model help? I compared five regression models using the same cross-validation approach, from linear regression to gradient boosting.</p>
+<details><summary>Inside the pipeline</summary><p>I handled missing values, encoded categories and scaled numerical features in a scikit-learn pipeline. I used RMSE, MAE and R² to compare predictions.</p></details>
+<a class="cta" href="https://github.com/Anamikaasinghraj/end-to-end-housing-price-prediction-ml">View project ↗</a></div></article>
+<article id="bihar"><div class="preview data"><div class="paper"><small>Yearly visitors · Top 3</small>
+<select id="category" aria-label="Filter heritage sites by type"></select><div id="bars" aria-live="polite"></div></div></div>
+<div><small>03 / Data analysis</small><h3>Bihar Heritage</h3><p>Which places draw the most visitors in Bihar? I explored heritage sites by district, type and visitor count using Python, Pandas and Seaborn.</p>
+<details><summary>Explore the data</summary><p>Choose a category to rank sites by yearly visitors. Figures come from my project dataset and are illustrative, not official tourism statistics.</p></details>
+<a class="cta" href="https://github.com/Anamikaasinghraj/Bihar_Heritage">View project ↗</a>
+<a class="link" href="heritage.csv" download>CSV ↓</a></div></article>
+</section>
+<section id="about"><small>02 / About me</small><h2>Behind the <i>code.</i></h2>
+<div id="education"><small>Education &nbsp; / &nbsp; 2023–2027</small>
+<h3>Oriental Institute of Science and Technology</h3>
+<div>B.Tech in Computer Science and Business System</div></div>
+<div class="split"><p>I’m Anamika. I like working on both sides of a chart. In my Bihar Heritage project, that meant exploring the data in Python, then building a way for anyone to compare sites without opening a notebook.</p>
+<div><strong>Web development</strong><p>HTML, CSS, JavaScript, TypeScript, React, Next.js</p><strong>Currently studying</strong><p>Python, data structures, machine learning and generative AI</p></div></div></section>
+</main>
+<footer id="contact"><small>03 / Contact</small><h2>Let’s <i>talk.</i></h2>
+<div id="links"><a class="github" href="https://github.com/Anamikaasinghraj">GitHub ↗</a></div>
+<div class="end">© Anamika Singh Raj <a href="#top">Back to top ↑</a></div></footer>
+</body></html>
